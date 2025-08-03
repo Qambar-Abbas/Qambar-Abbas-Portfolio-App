@@ -1,16 +1,20 @@
-# portfolio_app
+# Qambar Abbas - AI Engineer Portfolio
 
-A new Flutter project.
+A sleek, interactive Flutter app showcasing my expertise in **AI/ML engineering, backend development, and full-stack solutions**. 
 
-## Getting Started
+## Key Features:
+- **Modern UI** with light/dark theme toggle  
+- **Interactive project showcase** with detailed descriptions  
+- **Skills visualization** with proficiency indicators  
+- **Professional experience timeline**  
+- **Contact form** with email, phone, and social media integration  
 
-This project is a starting point for a Flutter application.
+## Technical Highlights:
+- Built with **Flutter** (cross-platform development)  
+- Demonstrates expertise in:  
+  - Python, Django, Flask  
+  - NLP and REST APIs  
+  - Clean UI/UX implementation  
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Target Audience:
+Perfect for recruiters, clients, or collaborators who want to explore my work in an engaging digital format.
